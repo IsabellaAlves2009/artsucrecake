@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Art Sucré | Confeitaria Artesanal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { pastry: '#FDF7F2', rose: '#D4A373', dark: '#432818' },
+                    fontFamily: { serif: ['Cormorant Garamond', 'serif'], sans: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-pastry text-dark font-sans">
+    <nav class="fixed w-full z-[100] bg-white/90 backdrop-blur-md border-b border-rose/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif italic tracking-widest text-rose uppercase">
+                L'Art <span class="text-dark font-bold">Sucré</span>
+            </div>
+            <ul class="hidden md:flex space-x-10 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#doces">Menu</a></li>
+                <li><a href="#" class="bg-rose text-white px-6 py-2 rounded-full transition hover:bg-dark">Encomendas</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section id="home" class="relative min-h-screen flex items-center pt-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h1 class="text-6xl md:text-8xl font-serif leading-tight mb-6">Pequenos <br> <span class="italic text-rose">Prazeres.</span></h1>
+                <p class="text-dark/70 text-lg mb-8 font-light italic">"Onde cada detalhe é esculpido com açúcar e afeto."</p>
+                <a href="#doces" class="border-b-2 border-rose pb-2 font-bold uppercase text-xs tracking-widest">Ver Vitrine</a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_1280.jpg" 
+                     class="rounded-[40px] shadow-2xl w-full h-[500px] object-cover" alt="Bolo">
+            </div>
+        </div>
+    </section>
+    <section id="doces" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-center text-4xl font-serif italic mb-20 underline decoration-rose/30 underline-offset-8">Nossas Delícias</h2>     
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-center">               
+                <div class="group">
+                    <div class="overflow-hidden rounded-full aspect-square mb-8 border-[12px] border-pastry shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?q=80&w=600&auto=format&fit=crop" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Macarons Coloridos">
+                    </div>
+                    <h3 class="text-2xl font-serif italic mb-2">Macarons Parisiens</h3>
+                    <p class="text-dark/60 text-sm italic tracking-wide">Crocantes por fora, macios por dentro.</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-full aspect-square mb-8 border-[12px] border-pastry shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?q=80&w=600&auto=format&fit=crop" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Cupcakes">
+                    </div>
+                    <h3 class="text-2xl font-serif italic mb-2">Boutique Cakes</h3>
+                    <p class="text-dark/60 text-sm italic tracking-wide">Mini bolos decorados com cremes leves.</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-full aspect-square mb-8 border-[12px] border-pastry shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?q=80&w=600&auto=format&fit=crop" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Tortas Finas">
+                    </div>
+                    <h3 class="text-2xl font-serif italic mb-2">Tortas Finas</h3>
+                    <p class="text-dark/60 text-sm italic tracking-wide">Frutas frescas e massa amanteigada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="py-12 bg-pastry text-center border-t border-rose/10">
+        <p class="text-dark/50 text-[10px] uppercase tracking-[0.5em] font-bold">Design by Isabella Alves &copy; 2026</p>
+    </footer>
+</body>
+</html>
